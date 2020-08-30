@@ -13,6 +13,12 @@
 # Reference for line parameter database `aer_v_3.5`
 - Mlawer, E. J., Turner, D. D., Paine, S. N., Palchetti, L., Bianchini, G., Payne, V. H., _et al._ (2019). Analysis of water vapor absorption in the far‐infrared and submillimeter regions using surface radiometric measurements from extremely dry locations. _Journal of Geophysical Research: Atmospheres_, **124**, 8134–8160. [Download from JGR](https://doi.org/10.1029/2018JD029508)
 
+# Line Coupling
+
+Hoke, M.L., S.A. Clough, W.J. Lafferty, and B.W. Olson. Line coupling inoxygen and carbon dioxide. In J. Lenoble and J.F. Geleyn, editors, _IRS 88: Current Problems in Atmospheric Radiation_, 368-371. A. Deepak Hampton, VA, 1989.
+
+Strow, L.L, D.C. Tobin, and S.E. Hannon. A compilation of first-order line mixing coefficients for CO2 Q-branches. _J. Quant. Spectrosc. Radiat.Transfer_, **52**, 281-294, 1994.
+
 # Other Historical References
 
 Rothman _et al._, The HITRAN 2012 molecular spectroscopic database, _J. Quant. Spectrosc. Radiat. Transfer._, **130**, pp. 4-50, 2013. [PDF on HITRAN site](https://www.cfa.harvard.edu/hitran/Download/HITRAN2012.pdf)
