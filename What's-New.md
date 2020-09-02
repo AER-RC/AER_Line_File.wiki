@@ -1,6 +1,38 @@
 # AER Line File
 
 | Line File Version | Release Date | Notes |
+| v3.8 | September 2020 |<ul>
+      <li> The line parameters were updated to HITRAN 2016 with the following exceptions: </li>
+      <ul>
+      <li style="font-weight: bold;">H<sub>2</sub>O line parameters: &nbsp;</li>
+          <ul> <li>The H2O parameters in aer_v_3.8 are the same as in aer_v_3.6 and aer_v_3.7.</li>
+          </ul>
+      </ul>
+      <ul>
+      <li style="font-weight: bold;">CO<sub>2</sub> line parameters: &nbsp;</li>
+          <ul> <li>The CO2 parameters in aer_v_3.8 are the same as in aer_v_3.6 and aer_v_3.7.</li> </ul>
+</ul>
+      <ul>
+      <li style="font-weight: bold;">O<sub>3</sub> line parameters: &nbsp;</li>
+          <ul> <li>Updated to HITRAN 2016 but with the line strengths scaled according to recent HITRAN recommendations.</li> </ul>
+</ul>
+      <ul>
+      <li style="font-weight: bold;">CH<sub>4</sub> line parameters: &nbsp;</li>
+          <ul> <li>o    Updated to HITRAN 2016 with the addition of line coupling parameters for the v3 (3000 cm-1) and v4 (1300 cm-1) bands of the main isotopologue. The line coupling parameters were calculated using the HITRAN 2016 line parameters and the method of Tran et al., 2006.</li> </ul>
+</ul>
+
+      <ul>
+      <li style="font-weight: bold;">O<sub>2</sub> line parameters: &nbsp;</li>
+          <ul> <li>Updated to HITRAN 2016 with the following exceptions:</li>
+          <ul> <li>     60 GHz O2 lines and the 120 Ghz O2 line are from from Tretyakov et al. (2005), as implemented in MonoRTM v4.2. </li> </ul>
+          <ul><li>      0 cm-1 "Debye line" for O2 is the same as in MonoRTM v4.2 and aer_v_3.2, all other O2 lines below 1.497951 cm-1 have been removed </li> </ul>
+          <ul> <li>     The 53 'high J' lines in the 60 GHz band (25 for iso 1, 28 for iso 2) that were present in HITRAN 2008 and aer_v_3.2 but were not included in HITRAN 2012 were kept for aer_v_3.8 </li></ul>
+          <ul><li>      The self- and air-broadened widths of the lines at 834 GHz, 1466 GHZ, and 1525 GHz have been increased by 5% from the HITRAN 2012 value based on the analysis of SAO FTS (Paine and Turner, 2013) measurements taken at Cerro Toco, Chile, as part of the RHUBC-II campaign </li> </ul>
+          <ul><li>      A-band O2 line parameters as provided by OCO-2 ABSCO v5.1 were added. The modifications span 12847-13339 cm-1. </li></ul>
+          <ul><li>      Added Schumann-Runge O2 lines from HITRAN 2012 UV line file "07_UV06.par". </li></ul>
+</ul>
+</ul>
+
 | :--- | :--- | :--- |
 | v3.7 | November 2019 | <ul><li>**O<sub>2</sub> line parameters**:</li><ul><li>Added Schumann-Runge O<sub>2</sub> lines from HITRAN 2012 UV line file `07_UV06.par`. (M. Iacono)</li></ul></ul> |
 | v3.6 | August 2017 | <ul><li>**H<sub>2</sub>O parameters**:</li><ul><li>A baseline water vapor dataset was established to reflect various databases in different spectral domains:</li><ul><li><6000 cm<sup>-1</sup>: HITRAN 2012</li><li>6000-7925: HITRAN 2012 with Mikhailenko</li><li>7925-9395: HITRAN 2012 with Regalia</li><li>9395-12000: HITRAN 2012</li><li>>12000: AER Version 3.3</li></ul><li>Additional modifications to line parameters were made to match TCCON observations.</li></ul><li>**O<sub>2</sub> line parameters**:</li><ul><li>A-band O<sub>2</sub> line parameters as provided by OCO-2 ABSCO v5.0 were added. The modifications span 12847-13339 cm<sup>-1</sup>.</li></ul><li>**CO<sub>2</sub> line parameters**:</li><ul><li>Weak- and strong-band CO<sub>2</sub> line parameters as provided by OCO-2 ABSCO v5.0 tables were added. Weak band modifications span 5929-6392 cm<sup>-1</sup>, and strong-band edits cover 4695-5019 cm<sup>-1</sup>.</li></ul></ul> |
